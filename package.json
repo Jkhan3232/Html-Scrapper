@@ -1,0 +1,26 @@
+{
+  "name": "scraperr",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon render-service.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "body-parser": "^2.2.0",
+    "cheerio": "^1.1.2",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "helmet": "^8.1.0",
+    "ip-range-check": "^0.2.0",
+    "node-fetch": "^3.3.2",
+    "nodemon": "^3.1.10",
+    "p-limit": "^7.1.1",
+    "playwright": "^1.56.0",
+    "undici": "^7.16.0"
+  }
+}
